@@ -1,0 +1,56 @@
+# Installation
+
+How to install cfPassphrase depends on the CFML engine you are using.
+
+With OpenBD and Railo it is possible to install cfPassphrase as an extension.
+The process for both of these is the same as for any other extension/plugin, but
+is also described in the relevant sections below.
+
+Adobe ColdFusion does not provide an extension API, so it is not possible to
+provide the built-in functions, but it is possible to make custom tags act as
+built-in tags, and (with CF9 and above) to provide a global CFC.
+
+The steps required for this are detailed below.
+
+Once you have installed cfPassphrase, see [[Usage]] for how to use it.
+
+
+## ColdFusion
+
+1. Put `cfpassphrase.jar` in `{cfusion}/lib` directory.
+2. Put `passphrase.cfc` in `{cfusion}/CustomTag` directory.
+3. Put `passphrase.cfm` in `{cfusion}/wwwroot/WEB-INF/cftags` directory.
+4. Restart the server.
+
+### Notes:
+* For ColdFusion 9 and below, `{cfusion}` is simply `{install-dir}`.
+* For ColdFusion 10 and above, `{cfusion}` is `{install-dir}/cfusion`.
+* The correct lib directory is the one containing `cfusion.jar`.
+
+
+## OpenBlueDragon
+
+1. Put `cfpassphrase.jar` in `{openbd}/webapps/openbd/WEB-INF/lib` directory.
+2. Rename the file to `openbdplugin-cfpassphrase.jar`
+3. Restart the server.
+
+### Notes:
+* The correct lib directory is the one containing `OpenBlueDragon.jar`.
+* Older versions of OpenBD may require editing `bluedragon.xml` to identify the 
+plugin. Check the log file in `{openbd}/webapps/openbd/WEB-INF/bluedragon/work`
+to see if the PluginManager is picking up the plugin.
+
+
+## Railo
+
+1. Put `cfpassphrase.jar` in `{railo-lib}` directory.
+2. Put `cfpassphrase.fld` in `{railo-server}/context/library/fld` directory.
+3. Put `cfpassphrase.tld` in `{railo-server}/context/library/tld` directory.
+4. Restart the server.
+
+### Notes:
+* Depending on your install method, {railo-lib} is either `{install-dir}/lib/ext`
+or just `{install-dir}/lib` - look for `railo.jar` to find the right place. 
+* The `{railo-server}` directory defaults to `{railo-lib}/railo` but can be 
+configured to another location. Check the servlet configuration for a 
+`railo-server-root` parameter to see if it has moved.
