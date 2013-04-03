@@ -8,10 +8,23 @@ it, including the algorithm, version and iterations.
 These details can be used to determine whether a passphrase might need to be 
 re-hashed using a newer algorithm or increased number of iterations.
 
+In addition to the supported algorithms, this function will also identify hashes
+from common crypt implementations.
+
 
 ## Returns
 
 A struct containing information about the hash provided.
+
+Different algorithms provide different keys. All algorithms provide at least
+the key "Algorithm" containing its name, and "Status" providing a guide to 
+whether this algorithm can/should be used:
+ 
+ * Supported   - implemented and no known issues.
+ * Obsolete    - no longer recommended for use.
+ * Unsupported - not implemented, but not obsolete.
+
+(Note that this value does _not_ consider algorithm parameters.)
 
 
 ## Function syntax
