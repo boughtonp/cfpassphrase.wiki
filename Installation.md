@@ -12,6 +12,10 @@ built-in tags, and (with CF9 and above) to provide a global CFC.
 
 The steps required for this are detailed below.
 
+Note that for simplicity the JAR file is referred to as `cfpassphrase.jar` here
+- the actual filename includes a version number, e.g. `cfpassphrase-0.1.jar` 
+which of course indicates the version of cfPassphrase you are using.
+
 Once you have installed cfPassphrase, see [[Usage]] for how to use it.
 
 
