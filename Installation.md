@@ -54,3 +54,14 @@ or just `{install-dir}/lib` - look for `railo.jar` to find the right place.
 * The `{railo-server}` directory defaults to `{railo-lib}/railo` but can be 
 configured to another location. Check the servlet configuration for a 
 `railo-server-root` parameter to see if it has moved.
+
+
+## Coldbox Plugin
+
+1. Put `cfpassphrase.jar` in your javaloader lib directory. If you do not have
+one, you can create a `lib` directory in the application root.
+2. Configure the setting `javaloader_libpath` to point to the `lib` directory.
+This setting is defined in the config file (defaults to `conf/Coldbox.cfc`).
+3. Put `Passphrase.cfc` in your `plugins` directory - again, this defaults to
+being in the application root, but can be re-configured in the config file.
+4. Perform an `fwreinit` to pick-up the new config.
