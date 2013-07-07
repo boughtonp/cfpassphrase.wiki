@@ -12,6 +12,8 @@ built-in tags, and (with CF9 and above) to provide a global CFC.
 
 The steps required for this are detailed below.
 
+Packaged downloads are available on the [project's homepage](http://sorcerersisle.com/projects:cfpassphrase.html).
+
 Note that for simplicity the JAR file is referred to as `cfpassphrase.jar` here - 
 the actual filename includes a version number, e.g. `cfpassphrase-0.1.jar` which 
 of course indicates the version of cfPassphrase you are using.
