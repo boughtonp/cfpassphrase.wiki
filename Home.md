@@ -8,8 +8,6 @@ The library takes the form of three functions and a tag, making it easy to use
 algorithms specifically designed to securely produce salted hashes that are
 resistant to brute-force attacks.
 
-**WARNING: cfPassphrase has not yet been released. All functionality is liable to change.**
-
 Everything you need to know to use cfPassphrase is contained within this 
 documentation:
 
