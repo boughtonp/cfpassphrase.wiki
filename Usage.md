@@ -98,7 +98,7 @@ And similarly to check:
 
 	if ( new Passphrase().check( PassphraseToCheck , UserHash ) )
 
-Whilst this global CFC method can also work on Railo and OpenBD, it is 
+Whilst this global CFC method can also work on Lucee, Railo and OpenBD, it is 
 unnecessary and not setup with the standard install.
 
 If you are writing code to work across multiple CFML engines, you can do:

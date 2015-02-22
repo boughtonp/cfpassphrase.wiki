@@ -2,7 +2,7 @@
 
 How to install cfPassphrase depends on the CFML engine you are using.
 
-With OpenBD and Railo it is possible to install cfPassphrase as an extension.
+With OpenBD, Lucee and Railo it is possible to install cfPassphrase as an extension.
 The process for both of these is the same as for any other extension/plugin, but
 is also described in the relevant sections below.
 
@@ -47,19 +47,21 @@ plugin. Check the log file in `{openbd}/webapps/openbd/WEB-INF/bluedragon/work`
 to see if the PluginManager is picking up the plugin.
 
 
-## Railo
+## Lucee / Railo
 
-1. Put `cfpassphrase.jar` in `{railo-lib}` directory.
-2. Put `cfpassphrase.fld` in `{railo-server}/context/library/fld` directory.
-3. Put `cfpassphrase.tld` in `{railo-server}/context/library/tld` directory.
+(For Railo installation, read "railo" for every instance of "lucee" below.)
+
+1. Put `cfpassphrase.jar` in `{lucee-lib}` directory.
+2. Put `cfpassphrase.fld` in `{lucee-server}/context/library/fld` directory.
+3. Put `cfpassphrase.tld` in `{lucee-server}/context/library/tld` directory.
 4. Restart the server.
 
 ### Notes:
-* Depending on your install method, {railo-lib} is either `{install-dir}/lib/ext`
-or just `{install-dir}/lib` - look for `railo.jar` to find the right place. 
-* The `{railo-server}` directory defaults to `{railo-lib}/railo` but can be 
+* Depending on your install method, {lucee-lib} is either `{install-dir}/lib/ext`
+or just `{install-dir}/lib` - look for `lucee.jar` to find the right place. 
+* The `{lucee-server}` directory defaults to `{lucee-lib}/lucee` but can be 
 configured to another location. Check the servlet configuration for a 
-`railo-server-root` parameter to see if it has moved.
+`lucee-server-root` parameter to see if it has moved.
 
 
 ## Coldbox Plugin
